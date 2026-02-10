@@ -1,0 +1,15 @@
+{
+    "name": "mattys/power-meter",
+    "autoload": {
+        "psr-4": {
+            "Mattys\\PowerMeter\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Mattys",
+            "email": "mattys.lachaise@etu.univ-nantes.fr"
+        }
+    ],
+    "require": {}
+}
